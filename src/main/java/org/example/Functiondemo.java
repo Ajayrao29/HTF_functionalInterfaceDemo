@@ -4,7 +4,7 @@ import java.util.function.Function;
 import java.util.function.UnaryOperator;
 import java.util.function.BinaryOperator;
 
-public class Main2 {
+public class Functiondemo {
     public static void main(String[] args) {
         Function<String, Integer> function=(String s)->s.length();
         Integer result=function.apply("MS Dhoni)");
