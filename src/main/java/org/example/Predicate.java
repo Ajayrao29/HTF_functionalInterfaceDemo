@@ -7,3 +7,4 @@ public class Predicate {
         System.out.println("Result:"+res);
     }
 }
+

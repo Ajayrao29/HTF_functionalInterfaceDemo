@@ -17,3 +17,5 @@ public class Functiondemo {
         System.out.println("Binary:"+binary.apply(10,20));
     }
 }
+
+
